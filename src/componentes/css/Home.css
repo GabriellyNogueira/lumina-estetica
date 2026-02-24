@@ -1,0 +1,97 @@
+/* Compensa a navbar fixed-top + deixa o hero bonito */
+.hero-section {
+  min-height: 100vh;
+  padding-top: 110px; /* MUITO IMPORTANTE por causa do fixed-top */
+  padding-bottom: 60px;
+
+  /* fundo com profundidade */
+  background: linear-gradient(180deg, #7a8530 0%, #939961 40%, #d6e6e7 100%);
+}
+
+/* centraliza e dá respiro */
+.hero-container {
+  padding-top: 20px;
+}
+
+/* sub-titulo (CLINICA...) */
+.sub {
+  letter-spacing: 6px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.75);
+  text-transform: uppercase;
+}
+
+/* título */
+.hero-title {
+  font-weight: 500;
+  color: white;
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  line-height: 1.05;
+  font-family: "Montserrat Alternates", sans-serif;
+}
+
+.text-rosa {
+  color: #f5c3d4;
+  font-family: "Great Vibes", cursive;
+}
+
+/* texto */
+.hero-text {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 520px;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+/* badges */
+.hero-badge {
+  background: rgba(244, 223, 230, 0.92);
+  color: #6b2b45;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+/* botão principal */
+.botao {
+  background: #e994b6;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 12px 20px;
+  font-weight: 700;
+}
+
+.botao:hover {
+  background: #eea6bf;
+  color: white;
+}
+
+/* botão secundário */
+.botao-outline {
+  border-radius: 16px;
+  border: 2px solid #fff;
+  color: #fff;
+  font-weight: 700;
+}
+.botao-outline:hover {
+  background: #ffffff;
+  border: 2px solid #fff;
+  color: #e994b6;
+}
+
+/* moldura da imagem */
+.hero-img-wrap {
+  background: rgba(176, 180, 170, 0.9);
+  padding: 10px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* imagem */
+.hero-img {
+  border-radius: 14px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}

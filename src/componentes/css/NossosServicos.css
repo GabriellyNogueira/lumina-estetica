@@ -1,0 +1,23 @@
+.fw-bold{
+    color: #E0A3BB;
+}
+.card{
+   background: #f8efef;
+   border: 1px solid rgb(250, 218, 231);
+
+}
+.card h5,h6{
+    font-family: "Montserrat Alternates", sans-serif; 
+    color: rgb(8, 8, 8);
+}
+.card-subtitle{
+    font-family: "Montserrat Alternates", sans-serif; 
+    color: #aa9595;
+    font-weight: 600;
+   
+}
+.card-text{
+    font-family: "Montserrat Alternates", sans-serif; 
+    color: #e994b6;
+    font-weight: 800;
+}

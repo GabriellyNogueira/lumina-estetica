@@ -1,0 +1,41 @@
+.custom-navbar {
+  background-color: rgba(162, 173, 90, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 14px 0;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 35px;
+  color: white !important;
+  font-family: "Great Vibes", cursive;
+}
+
+.navbar-brand span {
+  color: #f5c3d4;
+  font-family: "Great Vibes", cursive;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #f4dfe6 !important;
+}
+
+.btn-agendar {
+  background-color: #e0a3bb;
+  padding: 8px 18px !important;
+  border-radius: 30px;
+  color: white !important;
+}
+
+.btn-agendar:hover {
+  background-color: #d88fa9;
+}
