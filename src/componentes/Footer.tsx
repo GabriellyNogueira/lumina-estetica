@@ -77,7 +77,7 @@ export default function Footer() {
           © {new Date().getFullYear()} Lumina Estética. Todos os direitos reservados.
         </div>
         <div className="text-center" style={{ fontSize: 13 }}>
-            Desenvolvido com ❤️ por  <a style={{ textDecoration: "none", color: "#fff" }} href="https://gabriellynogueira.github.io/meu-portifolio/">Gabrielly Nogueira</a>
+            Desenvolvido com ❤️ por  <a style={{ textDecoration: "none", color: "#fff" }} href="https://gabrielly-codes.vercel.app/">Gabrielly Nogueira</a>
         </div>
       </div>
     </footer>
